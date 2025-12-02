@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/card_db
+    username: carddemo
+    password: carddemo123
+  
+  jpa:
+    show-sql: true
+
+logging:
+  level:
+    com.carddemo: DEBUG
+    org.springframework.web: DEBUG
